@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkLine - Advanced Grid Protection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Notification Center -->
+    <div class="notification-center" id="notification-center"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h1>SparkLine</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#dashboard" class="active">Dashboard</a></li>
+                        <li><a href="#alerts">Alerts</a></li>
+                        <li><a href="#map">Network</a></li>
+                        <li><a href="#csr">CSR</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Intelligent Grid Protection System</h2>
+                <p>Advanced AI-powered monitoring to prevent electrical accidents and wildfires through real-time fault detection</p>
+                <div class="status-grid">
+                    <div class="status-card">
+                        <div class="status-value" id="total-lines">142</div>
+                        <div class="status-label">Transmission Lines</div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-value" id="active-alerts">0</div>
+                        <div class="status-label">Active Alerts</div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-value" id="response-time">2.3s</div>
+                        <div class="status-label">Avg Response Time</div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-value" id="uptime">99.97%</div>
+                        <div class="status-label">System Uptime</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Live Monitoring Dashboard</h2>
+                <button id="test-alert" class="btn btn-warning">
+                    <i class="fas fa-bell"></i> Test Alert System
+                </button>
+            </div>
+            <div class="dashboard-grid">
+                <div class="main-panel">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Network Activity</h3>
+                            <span class="status-badge">Live</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="activity-list" id="activity-list">
+                                <!-- Activity items will be dynamically added -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Transmission Network Map</h3>
+                            <span class="status-badge">Real-time</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="map-container" id="network-map">
+                                <div class="map-grid"></div>
+                                <!-- Power lines and nodes will be dynamically added -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="alert-panel card">
+                    <div class="card-header alert-header">
+                        <h3>Active Alerts</h3>
+                        <span class="status-badge" id="alert-count">0</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="alert-list" id="alert-list">
+                            <div class="no-alerts">
+                                <i class="fas fa-check-circle" style="font-size: 3rem; color: var(--success); margin-bottom: 1rem;"></i>
+                                <p>No active alerts</p>
+                                <p style="color: var(--gray); font-size: 0.9rem;">All systems operational</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSR Section -->
+    <section id="csr" class="csr">
+        <div class="container">
+            <h2 class="section-title">Our Commitment to Society & Environment</h2>
+            <div class="csr-grid">
+                <div class="csr-card">
+                    <div class="csr-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Public Safety</h3>
+                    <p>Preventing electrical accidents through immediate fault isolation and rapid response protocols</p>
+                </div>
+                <div class="csr-card">
+                    <div class="csr-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Wildfire Prevention</h3>
+                    <p>Reducing wildfire risks by 92% through early detection of line faults in forested areas</p>
+                </div>
+                <div class="csr-card">
+                    <div class="csr-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Grid Reliability</h3>
+                    <p>Minimizing outage durations by 78% through targeted isolation and predictive maintenance</p>
+                </div>
+                <div class="csr-card">
+                    <div class="csr-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Community Partnership</h3>
+                    <p>Working with 65+ communities to enhance emergency response and grid resilience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>SparkLine</span>
+                    </div>
+                    <p>Advanced Grid Protection for Safer Communities</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Emergency Contacts</h4>
+                    <a href="#">Control Room: 1-800-SPARKLINE</a>
+                    <a href="#">Field Operations: 1-800-GRIDHELP</a>
+                    <a href="#">Public Safety: 1-800-POWEROK</a>
+                </div>
+                <div class="footer-section">
+                    <h4>CSR Initiatives</h4>
+                    <a href="#">Community Safety Programs</a>
+                    <a href="#">Environmental Protection</a>
+                    <a href="#">Educational Outreach</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2023 SparkLine Grid Technologies. All rights reserved.
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sustainability Report</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio element for alarm -->
+    <audio id="alarm-sound" loop>
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-classic-alarm-995.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
